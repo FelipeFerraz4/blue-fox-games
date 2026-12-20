@@ -40,6 +40,16 @@ Jogo Godot do repositório vizinho `as-aventuras-de-alicia`. Aqui ficam só as p
 - **Na VPS** os arquivos precisam ser enviados à parte; o `docker-compose.prod.yml` monta a pasta no container:
   `rsync -av public/alicia/arquivos/ usuario@vps:~/apps/blue-fox/blue-fox-games/public/alicia/arquivos/`
 
+## Idiomas do site (português e inglês)
+
+Português na raiz, inglês em `/en/` (mesma convenção do Aquarismo), com slugs em inglês: `/en/`, `/en/games`, `/en/about`, `/en/updates`, `/en/alicia/`, `/en/alicia/play`, `/en/alicia/download`, `/en/alicia/walkthrough`.
+
+- **Cada idioma é um HTML próprio** (`public/en/*.html` são cópias traduzidas à mão das páginas em português, com `<html lang="en">`). Ao mudar uma página, mude as duas. Cada página tem `<link rel="alternate" hreflang>` para as duas versões (relativos: o domínio ainda não existe, então não há sitemap).
+- `site.js` tem a tabela `ROUTES` (par pt/en de cada página): ela alimenta o seletor **PT | EN** do cabeçalho e da gaveta, que só aparece em páginas que existem nos dois idiomas, e os links do menu. Página traduzida nova = uma linha em `ROUTES`. A escolha vai para `localStorage` (`bf-lang`); na primeira visita a uma página em português, um navegador em inglês é levado à versão em inglês.
+- Os textos dos jogos do catálogo em inglês ficam em `window.BF_GAMES_EN` (`games.js`, por `id`); jogo novo = acrescentar o mesmo `id` lá.
+- **Ainda só em português**: os próprios jogos (`/memoria`, `/beat`, `/defense`, `/pulse`, `/genius`) e o jogo web de Alícia (que sempre abre em português até o inglês dele ser liberado).
+- O detonado em inglês é gerado no repositório do jogo (`tools/gerar_detonado.py --en`, texto em `tools/detonado_en.py`) e copiado por `tools/publicar_no_site.sh`; `public/en/alicia/walkthrough.html` é versionado (não edite à mão).
+
 ## Páginas legais (`/legal/`)
 
 Política de privacidade e termos de uso, em português e inglês, pensadas para a **LGPD**, o **GDPR** e as leis dos **EUA** (CCPA/CPRA e COPPA). Servem ao site e a *As Aventuras de Alícia* (o endereço para a Play Console é `/legal/pt/privacy`).
