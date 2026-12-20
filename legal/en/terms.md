@@ -5,13 +5,13 @@
 > - How we handle data is in the [Privacy Policy](/legal/en/privacy).
 
 ## 1. Who provides the service, and acceptance
-These Terms of Use are between you and **{{nome_legal}}** (ID no. {{documento}}, {{endereco}}), which operates **Blue Fox Games** under the Blue Fox Global Group brand ("we"). By using the website, the games or the app, you state that you have read and agree to these Terms. If you do not agree, do not use the service.
+These Terms of Use are between you and **{{nome_legal}}**, an individual, who operates **Blue Fox Games** under the Blue Fox Global Group brand ("we"). By using the website, the games or the app, you state that you have read and agree to these Terms. If you do not agree, do not use the service.
 
 ## 2. What we offer
 - The **Blue Fox Games website** and the games played on it.
 - The game **As Aventuras de Alícia**, for Android, Windows, Linux and browsers.
 
-The service is **free**, has no ads and requires no account. Some parts are still **in development or testing** (for example, the app on Google Play may be in closed testing). Features, levels and saved data may change, and the game may contain errors.
+The service is **free** and requires no account. Today it has no ads, but the site may show **third-party ads (from Google)** in the future, as described in the [Privacy Policy](/legal/en/privacy); the app and the game As Aventuras de Alícia will not have ads. Some parts are still **in development or testing** (for example, the app on Google Play may be in closed testing). Features, levels and saved data may change, and the game may contain errors.
 
 ## 3. License to use
 We grant you a **personal, free, non-exclusive, non-transferable and revocable** license to play. The game, the website, the art, the texts, the sounds, the names, the characters and the Blue Fox brand are ours or used with permission, and protected by copyright and trademark law. You **may not**, without written permission:
@@ -44,7 +44,7 @@ If you send us ideas, bug reports or suggestions, you allow us to use them to im
 The service is provided **"as is"**, for entertainment, with no warranty that it will meet any specific purpose. **To the extent permitted by law**, we are not liable for indirect losses, such as loss of progress, or for damages arising from use of the service or from failures beyond our control. Nothing in these Terms excludes or limits liability that the law does not allow to be excluded or limited, **nor your rights as a consumer** (for example, those of the Brazilian Consumer Defense Code, or the mandatory consumer protections of your country in the European Union or the United Kingdom).
 
 ## 9. Age
-The service is meant for all audiences. **Children under 13 should use it together with a parent or guardian** and should not provide personal data. Whoever is responsible for a minor is responsible for that use. See section 9 of the [Privacy Policy](/legal/en/privacy).
+The service is meant for all audiences. As Aventuras de Alícia has **fantasy combat** (Alícia fights monsters with a sword, with no blood); the age rating is shown in the store. **Children under 13 should use it together with a parent or guardian** and should not provide personal data. Whoever is responsible for a minor is responsible for that use. See section 10 of the [Privacy Policy](/legal/en/privacy).
 
 ## 10. Termination
 You may stop using the service at any time by uninstalling the app or no longer visiting the site. We may suspend or end your access if you break these Terms or the law. Sections that by their nature must keep applying (such as those on ownership, liability and governing law) remain in force after termination.
@@ -53,7 +53,7 @@ You may stop using the service at any time by uninstalling the app or no longer 
 We may update these Terms. The version and effective date are at the top of the page. If the change is important, we will announce it on the site. Continuing to use the service after the change means you agree to the new version.
 
 ## 12. Governing law and venue
-These Terms are governed by **Brazilian law**. If you are a **consumer**, you may bring a claim in the courts of your place of residence, as the Consumer Defense Code guarantees. In other cases, the courts of the district of the headquarters of {{nome_legal}}, in Brazil, are chosen. If you live in the **European Union or the United Kingdom**, this does not remove the mandatory protections of your country's law or your right to go to its courts.
+These Terms are governed by **Brazilian law**. If you are a **consumer**, you may bring a claim in the courts of your place of residence, as the Consumer Defense Code guarantees. In other cases, the courts of the place of residence of {{nome_legal}}, in Brazil, are chosen. If you live in the **European Union or the United Kingdom**, this does not remove the mandatory protections of your country's law or your right to go to its courts.
 
 ## 13. Contact
 Questions about these Terms: **{{email}}**.

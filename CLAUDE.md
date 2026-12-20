@@ -47,7 +47,7 @@ Política de privacidade e termos de uso, em português e inglês, pensadas para
 - **Fonte**: `legal/<idioma>/privacy.md`, `terms.md` e `ui.json`; `legal/idiomas.json` lista os idiomas (`"pronto": true` publica); `legal/entidade.json` tem os dados de quem responde pelo serviço; `legal/versao.json` tem versão e data.
 - **Gerar**: `npm run legal:build` escreve `public/legal/` (**versionado; não edite à mão**). `npm run legal:check` confere idiomas e seções (roda no `npm test`). `npm run legal:strict` falha se `entidade.json` tiver campo pendente: **rode antes de publicar**.
 - **Idioma novo**: copie `legal/pt` para `legal/<codigo>`, traduza, acrescente em `idiomas.json` e, para o cabeçalho e o rodapé, uma entrada em `TEXTS` no `public/site.js`.
-- **Revise o texto se mudar o que os jogos coletam** (conta, ranking, analytics, fontes do Google, banco de dados). Ele descreve o estado atual: sem cookies, sem banco, IP só para limite de abuso, Google Fonts no navegador.
+- **Revise o texto se mudar o que os jogos coletam** (conta, ranking, analytics, fontes do Google, banco de dados). Ele descreve o estado atual: sem cookies, sem anúncios, sem banco, IP só para limite de abuso, fontes hospedadas por nós (`public/fonts`). A seção de anúncios do Google descreve o futuro: ao ligar anúncios, atualize o texto, `versao.json` e ponha um aviso de cookies (CMP) para Europa/Reino Unido.
 
 ## Protocolo (namespace `/memory`)
 
