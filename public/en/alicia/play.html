@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Play Alícia's Adventures · BlueFox Games</title>
+  <meta name="description" content="Play Alícia's Adventures in your browser." />
+  <link rel="alternate" hreflang="pt-BR" href="/alicia/jogar" />
+  <link rel="alternate" hreflang="en" href="/en/alicia/play" />
+  <link rel="alternate" hreflang="x-default" href="/alicia/jogar" />
+  <link rel="icon" href="/bluefox-games-favicon.png" type="image/png" />
+  <link rel="stylesheet" href="/fonts.css" />
+  <link rel="stylesheet" href="/site.css" />
+  <link rel="stylesheet" href="/alicia/alicia.css" />
+</head>
+<body class="site">
+  <div id="site-header" data-active="alicia"></div>
+
+  <main>
+    <div class="page-body al-jogar">
+      <a class="al-voltar" href="/en/alicia/">← Alícia's Adventures</a>
+      <div class="al-quadro" id="quadro">
+        <button type="button" class="btn-primary-lg" id="comecar">▶ Start the game</button>
+        <p class="al-carregando">The first load downloads about 40 MB.</p>
+      </div>
+      <div class="al-barra">
+        <button type="button" class="btn-secondary-lg" id="telacheia" hidden>Fullscreen</button>
+        <p><b>Move:</b> W A S D or arrow keys · <b>Attack:</b> J or Z · <b>Talk:</b> E or C · <b>Run:</b> Space or X · <b>Enter</b> talks or attacks.
+        On a phone, hold the device sideways. Your progress is saved in this browser.</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="/site.js"></script>
+  <script src="/alicia/jogar.js"></script>
+</body>
+</html>

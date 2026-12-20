@@ -86,3 +86,63 @@ window.BF_GAMES = [
     ],
   },
 ];
+
+/* Textos em inglês de cada jogo (a página /en/games usa estes campos no lugar dos de cima).
+ * Jogo novo: acrescente aqui o mesmo `id`. `href` só muda quando a página do jogo tem versão em inglês. */
+window.BF_GAMES_EN = {
+  alicia: {
+    title: "Alícia's Adventures",
+    href: '/en/alicia/',
+    tags: ['Solo', '2D adventure', 'Pixel art', 'Test version'],
+    players: '1 player',
+    duration: '40–60 min',
+    description:
+      'The flood stranded your family. Climb the Chapada, learn to shrink and face the first dungeon inside an ancient tree.',
+    rules: [
+      'Explore the village, the trail and the woods, and talk to the animals.',
+      'Shrink in the stone circles to find secrets.',
+      'Solve puzzles and beat the boss of the first dungeon.',
+      'Play in your browser or download it for Windows and Linux; there is a full walkthrough.',
+    ],
+  },
+  memoria: {
+    title: 'Memory Match',
+    tags: ['1v1 online', 'Solo Campaign', 'vs Fox (Bot)'],
+    players: '1 or 2 players',
+    duration: '2–8 min',
+    description:
+      'Find the pairs on the 17-stage Journey, face the Fox Bot in tactical duels, or create a room and challenge someone online.',
+    rules: [
+      'Campaign mode: 4 Worlds and 17 Stages (with a Bonus Boss) and a 3-star rating (★★★).',
+      'Free mode: choose from 4 levels against the clock or in a Duel against the Fox.',
+      '1v1 Online: create a room, share the link and play with someone in real time.',
+      'On your turn, flip two cards. A match scores a point and you play again.',
+    ],
+  },
+  beat: {
+    tags: ['Solo', 'Reflex & Sound', 'Keyboard or Mouse'],
+    players: '1 player',
+    duration: '1–5 min',
+    description:
+      "Follow the rhythm of lights and sounds on the Fox's deck. Memorize the growing sequence of beats and repeat it on time without a mistake!",
+    rules: [
+      'Watch and listen to the sonic sequence played by the Fox Beat console.',
+      'Repeat it in the same order by tapping the lit pads or the keys.',
+      'After each successful round, a new beat is added and the pace speeds up.',
+      'Reach 12 or more beats to join the Fox Beat Masters leaderboard!',
+    ],
+  },
+  defense: {
+    tags: ['Solo', '11-Stage Campaign', 'Space & Upgrades', '3D Flight'],
+    players: '1 player',
+    duration: '5–15 min',
+    description:
+      'Defend the Solar System and the Milky Way aboard the Blue Fox Starfighter. Face the bio-alien armada across 11 cosmic stages from Earth to the Kuiper Belt!',
+    rules: [
+      'Solar System solo campaign: 11 story stages, from Earth to the Kuiper Belt.',
+      'Defend the planets, take on the solar forge at the Sun and cross the 2 asteroid belts.',
+      'Unlock vital upgrades: Double Laser, Triple Laser, Plasma Shield, Rapid Cannons and Antimatter Bombs.',
+      'Forward-flight effect with a 3D starfield and planets approaching on the horizon.',
+    ],
+  },
+};
