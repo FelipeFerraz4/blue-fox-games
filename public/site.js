@@ -8,6 +8,7 @@
   const NAV = [
     { key: 'home', href: '/', label: 'Início' },
     { key: 'games', href: '/jogos', label: 'Jogos' },
+    { key: 'alicia', href: '/alicia/', label: 'Alícia' },
     { key: 'about', href: '/sobre', label: 'Sobre' },
     { key: 'updates', href: '/atualizacoes', label: 'Atualizações' },
   ];

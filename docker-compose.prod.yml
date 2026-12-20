@@ -2,3 +2,6 @@ services:
   games:
     environment:
       NODE_ENV: production
+    volumes:
+      # Jogo web e downloads de As Aventuras de Alícia (grandes, fora do Git e da imagem).
+      - ./public/alicia/arquivos:/app/public/alicia/arquivos:ro

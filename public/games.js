@@ -6,6 +6,26 @@
  */
 window.BF_GAMES = [
   {
+    id: 'alicia',
+    title: 'As Aventuras de Alícia',
+    emoji: '🗡️',
+    cover: ['🌊', '👧', '🐦', '🦊', '🌳', '💧'],
+    href: '/alicia/',
+    status: 'available',
+    modes: ['single'],
+    tags: ['Solo', 'Aventura 2D', 'Pixel art', 'Versão de teste'],
+    players: '1 jogador',
+    duration: '40–60 min',
+    description:
+      'A enchente ilhou a sua família. Suba a Chapada, aprenda a encolher e encare a primeira dungeon dentro de uma árvore antiga.',
+    rules: [
+      'Explore a vila, a trilha e o bosque, e converse com os bichos.',
+      'Encolha nos círculos de pedra para achar os segredos.',
+      'Resolva quebra-cabeças e vença o chefe da primeira dungeon.',
+      'Jogue no navegador ou baixe para Windows e Linux; há um detonado completo.',
+    ],
+  },
+  {
     id: 'memoria',
     title: 'Jogo da Memória',
     emoji: '🧠',

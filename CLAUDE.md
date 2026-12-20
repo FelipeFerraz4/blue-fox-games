@@ -32,6 +32,14 @@ public/                             # site estático servido pelo Nest (URLs lim
 - **Página nova**: crie `public/<rota>.html` com `body.site`, `#site-header`, `#site-footer` e `site.js`, e adicione no array `NAV` do `site.js` se for para o menu.
 - **Botão de login**: qualquer elemento com `[data-login]` abre o modal "Login em breve". O login real (Keycloak) ainda não está integrado.
 
+## As Aventuras de Alícia (`/alicia/`)
+
+Jogo Godot do repositório vizinho `as-aventuras-de-alicia`. Aqui ficam só as páginas, em `public/alicia/`: `index.html` (home), `jogar.html`, `baixar.html` e `detonado.html`.
+
+- O jogo web e os downloads ficam em `public/alicia/arquivos/` (cerca de 110 MB, **fora do Git**). Gere e copie com `tools/publicar_no_site.sh` no repositório do jogo, que também atualiza o `detonado.html` (versionado; não edite à mão).
+- **Na VPS** os arquivos precisam ser enviados à parte; o `docker-compose.prod.yml` monta a pasta no container:
+  `rsync -av public/alicia/arquivos/ usuario@vps:~/apps/blue-fox/blue-fox-games/public/alicia/arquivos/`
+
 ## Protocolo (namespace `/memory`)
 
 | Cliente → servidor | Payload | Ack |
