@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Termos de Uso · BlueFox Games</title>
+  <meta name="robots" content="noindex" />
+  <link rel="stylesheet" href="/legal/legal.css" />
+  <script>
+    (function () {
+      var suportados = ["pt","en"];
+      var preferidos = navigator.languages || [navigator.language || 'pt'];
+      var escolhido = 'pt';
+      for (var i = 0; i < preferidos.length; i++) {
+        var base = String(preferidos[i]).toLowerCase().split('-')[0];
+        if (suportados.indexOf(base) >= 0) { escolhido = base; break; }
+      }
+      location.replace('/legal/' + escolhido + '/terms');
+    })();
+  </script>
+</head>
+<body class="lg-simples"><main><ul><li><a href="/legal/pt/terms" hreflang="pt-BR" lang="pt-BR">Português: Termos de Uso</a></li><li><a href="/legal/en/terms" hreflang="en" lang="en">English: Terms of Use</a></li></ul></main></body>
+</html>

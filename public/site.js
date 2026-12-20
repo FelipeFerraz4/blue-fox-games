@@ -5,12 +5,23 @@
 (() => {
   'use strict';
 
+  // Idioma da página (<html lang>): textos do cabeçalho e do rodapé. Idioma novo = uma entrada em TEXTS.
+  const LANG = (document.documentElement.lang || 'pt').slice(0, 2).toLowerCase();
+  const TEXTS = {
+    pt: { home: 'Início', games: 'Jogos', alicia: 'Alícia', about: 'Sobre', updates: 'Atualizações', privacy: 'Privacidade', terms: 'Termos de Uso', rights: 'Todos os direitos reservados.', openMenu: 'Abrir menu', closeMenu: 'Fechar menu', login: 'Login', loginFull: 'Fazer Login', nav: 'Navegação principal' },
+    en: { home: 'Home', games: 'Games', alicia: 'Alícia', about: 'About', updates: 'Updates', privacy: 'Privacy', terms: 'Terms of Use', rights: 'All rights reserved.', openMenu: 'Open menu', closeMenu: 'Close menu', login: 'Log in', loginFull: 'Log in', nav: 'Main navigation' },
+  };
+  const T = TEXTS[LANG] || TEXTS.pt;
+  // Em páginas em inglês os links legais vão direto para a versão em inglês; nas demais, a página
+  // /legal/privacy escolhe o idioma do navegador.
+  const LEGAL_BASE = LANG === 'en' ? '/legal/en' : '/legal';
+
   const NAV = [
-    { key: 'home', href: '/', label: 'Início' },
-    { key: 'games', href: '/jogos', label: 'Jogos' },
-    { key: 'alicia', href: '/alicia/', label: 'Alícia' },
-    { key: 'about', href: '/sobre', label: 'Sobre' },
-    { key: 'updates', href: '/atualizacoes', label: 'Atualizações' },
+    { key: 'home', href: '/', label: T.home },
+    { key: 'games', href: '/jogos', label: T.games },
+    { key: 'alicia', href: '/alicia/', label: T.alicia },
+    { key: 'about', href: '/sobre', label: T.about },
+    { key: 'updates', href: '/atualizacoes', label: T.updates },
   ];
 
   const USER_ICON =
@@ -34,10 +45,10 @@
       <header class="site-header">
         <div class="site-header-inner">
           ${brand()}
-          <nav class="sh-nav" aria-label="Navegação principal">${links('sh-link')}</nav>
+          <nav class="sh-nav" aria-label="${T.nav}">${links('sh-link')}</nav>
           <div class="sh-actions">
-            <button type="button" class="btn-login-header" data-login>${USER_ICON}<span>Login</span></button>
-            <button type="button" class="hamburger" id="drawer-open" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+            <button type="button" class="btn-login-header" data-login>${USER_ICON}<span>${T.login}</span></button>
+            <button type="button" class="hamburger" id="drawer-open" aria-label="${T.openMenu}"><span></span><span></span><span></span></button>
           </div>
         </div>
       </header>
@@ -45,11 +56,11 @@
       <aside class="drawer" id="drawer" aria-label="Menu">
         <div class="drawer-head">
           ${brand(true)}
-          <button type="button" class="drawer-close" id="drawer-close" aria-label="Fechar menu">✕</button>
+          <button type="button" class="drawer-close" id="drawer-close" aria-label="${T.closeMenu}">✕</button>
         </div>
         <nav class="drawer-nav">${links('drawer-link')}</nav>
         <div class="drawer-foot">
-          <button type="button" class="btn-primary-lg btn-block" data-login>${USER_ICON}<span>Fazer Login</span></button>
+          <button type="button" class="btn-primary-lg btn-block" data-login>${USER_ICON}<span>${T.loginFull}</span></button>
         </div>
       </aside>`;
 
@@ -73,9 +84,11 @@
           <div class="footer-brand"><img src="/bluefox-games-logo.png" alt="" /><span>BlueFox Games</span></div>
           <nav class="footer-links" aria-label="Rodapé">
             ${NAV.map((n) => `<a href="${n.href}">${n.label}</a>`).join('')}
-            <button type="button" data-login>Login</button>
+            <a href="${LEGAL_BASE}/privacy">${T.privacy}</a>
+            <a href="${LEGAL_BASE}/terms">${T.terms}</a>
+            <button type="button" data-login>${T.login}</button>
           </nav>
-          <div class="footer-copy">&copy; ${new Date().getFullYear()} Blue Fox Global Group &bull; Todos os direitos reservados.</div>
+          <div class="footer-copy">&copy; ${new Date().getFullYear()} Blue Fox Global Group &bull; ${T.rights}</div>
         </div>
       </footer>`;
   }

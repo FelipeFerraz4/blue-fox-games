@@ -40,6 +40,15 @@ Jogo Godot do repositório vizinho `as-aventuras-de-alicia`. Aqui ficam só as p
 - **Na VPS** os arquivos precisam ser enviados à parte; o `docker-compose.prod.yml` monta a pasta no container:
   `rsync -av public/alicia/arquivos/ usuario@vps:~/apps/blue-fox/blue-fox-games/public/alicia/arquivos/`
 
+## Páginas legais (`/legal/`)
+
+Política de privacidade e termos de uso, em português e inglês, pensadas para a **LGPD**, o **GDPR** e as leis dos **EUA** (CCPA/CPRA e COPPA). Servem ao site e a *As Aventuras de Alícia* (o endereço para a Play Console é `/legal/pt/privacy`).
+
+- **Fonte**: `legal/<idioma>/privacy.md`, `terms.md` e `ui.json`; `legal/idiomas.json` lista os idiomas (`"pronto": true` publica); `legal/entidade.json` tem os dados de quem responde pelo serviço; `legal/versao.json` tem versão e data.
+- **Gerar**: `npm run legal:build` escreve `public/legal/` (**versionado; não edite à mão**). `npm run legal:check` confere idiomas e seções (roda no `npm test`). `npm run legal:strict` falha se `entidade.json` tiver campo pendente: **rode antes de publicar**.
+- **Idioma novo**: copie `legal/pt` para `legal/<codigo>`, traduza, acrescente em `idiomas.json` e, para o cabeçalho e o rodapé, uma entrada em `TEXTS` no `public/site.js`.
+- **Revise o texto se mudar o que os jogos coletam** (conta, ranking, analytics, fontes do Google, banco de dados). Ele descreve o estado atual: sem cookies, sem banco, IP só para limite de abuso, Google Fonts no navegador.
+
 ## Protocolo (namespace `/memory`)
 
 | Cliente → servidor | Payload | Ack |
