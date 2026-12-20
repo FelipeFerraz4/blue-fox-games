@@ -5,3 +5,6 @@ coverage/
 .env.dev
 .env.prod
 *.tsbuildinfo
+
+# Jogo As Aventuras de Alícia: versão web e downloads (gerados por tools/publicar_no_site.sh no repo do jogo)
+public/alicia/arquivos/
