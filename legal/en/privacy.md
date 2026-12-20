@@ -20,7 +20,7 @@ It does not cover third-party sites and services we may link to, such as Google 
 ## 3. What data we handle, why, and on what basis
 | Data | Where it is kept | Why | Legal basis | For how long |
 | :--- | :--- | :--- | :--- | :--- |
-| **As Aventuras de Alícia progress** (map, health, items, etc.) | Only on your device or browser. **It never reaches us.** | Continue the game where you left off | Performance of the service you requested (LGPD art. 7, V; GDPR art. 6(1)(b)) | Until you delete it (section 9) |
+| **As Aventuras de Alícia progress and settings** (map, health, items; volume, full screen, on-screen buttons) | Only on your device or browser. **It never reaches us.** | Continue the game where you left off | Performance of the service you requested (LGPD art. 7, V; GDPR art. 6(1)(b)) | Until you delete it (section 9) |
 | **Progress, records, keys and nickname of the website games** | Your browser's local storage. **It never reaches us.** | Keep playing, show records, remember your keys | Performance of the service (same articles) | Until you delete it |
 | **Nickname, anonymous identifier and room code** (online Memory Game) | Server memory | Run the match and reconnect you to the same room | Performance of the service | While the room exists and up to 30 minutes after it empties. **Nothing is written to a database.** |
 | **IP address** | Server memory and server access logs | Security and abuse limits (number of connections and rooms created per IP) | Legitimate interest in keeping the service safe (LGPD art. 7, IX; GDPR art. 6(1)(f)) and legal obligation (Brazilian Internet Civil Framework, art. 15) | In memory, only during the connection. In logs, up to 6 months, unless a law or court order requires more |

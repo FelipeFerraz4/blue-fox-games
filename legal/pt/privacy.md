@@ -20,7 +20,7 @@ Ela não cobre sites e serviços de terceiros para os quais possamos ter links, 
 ## 3. Quais dados tratamos, para quê e com que fundamento
 | Dado | Onde fica | Para quê | Fundamento legal | Por quanto tempo |
 | :--- | :--- | :--- | :--- | :--- |
-| **Progresso de As Aventuras de Alícia** (mapa, vida, itens, etc.) | Somente no seu aparelho ou navegador. **Não chega até nós.** | Continuar o jogo de onde parou | Execução do serviço que você pediu (LGPD art. 7º, V; GDPR art. 6(1)(b)) | Até você apagar (seção 9) |
+| **Progresso e opções de As Aventuras de Alícia** (mapa, vida, itens; volume, tela cheia, botões na tela) | Somente no seu aparelho ou navegador. **Não chega até nós.** | Continuar o jogo de onde parou | Execução do serviço que você pediu (LGPD art. 7º, V; GDPR art. 6(1)(b)) | Até você apagar (seção 9) |
 | **Progresso, recordes, teclas e apelido dos jogos do site** | Armazenamento local do seu navegador. **Não chega até nós.** | Continuar jogando, mostrar recordes, lembrar suas teclas | Execução do serviço (mesmos artigos) | Até você apagar |
 | **Apelido, identificador anônimo e código da sala** (Jogo da Memória online) | Memória do servidor | Conduzir a partida e reconectar você à mesma sala | Execução do serviço | Enquanto a sala existe e até 30 minutos depois de vazia. **Nada é gravado em banco de dados.** |
 | **Endereço IP** | Memória do servidor e registros de acesso do servidor | Segurança e limites contra abuso (número de conexões e de salas criadas por IP) | Legítimo interesse em manter o serviço seguro (LGPD art. 7º, IX; GDPR art. 6(1)(f)) e obrigação legal (Marco Civil da Internet, art. 15) | Na memória, só durante a conexão. Nos registros, até 6 meses, salvo exigência legal ou ordem judicial |
