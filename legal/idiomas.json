@@ -1,4 +1,20 @@
 [
-  { "codigo": "pt", "lang": "pt-BR", "nome": "Português", "pronto": true },
-  { "codigo": "en", "lang": "en", "nome": "English", "pronto": true }
+  {
+    "codigo": "pt",
+    "lang": "pt-BR",
+    "nome": "Português",
+    "pronto": true
+  },
+  {
+    "codigo": "en",
+    "lang": "en",
+    "nome": "English",
+    "pronto": true
+  },
+  {
+    "codigo": "es",
+    "lang": "es",
+    "nome": "Español",
+    "pronto": true
+  }
 ]

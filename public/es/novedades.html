@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Novedades y Hoja de ruta · BlueFox Games</title>
+  <meta name="description" content="Lo que ya funciona en BlueFox Games, lo que está en desarrollo y lo que viene." />
+  <link rel="alternate" hreflang="pt-BR" href="/atualizacoes" />
+  <link rel="alternate" hreflang="en" href="/en/updates" />
+  <link rel="alternate" hreflang="es" href="/es/novedades" />
+  <link rel="alternate" hreflang="x-default" href="/atualizacoes" />
+  <link rel="icon" href="/bluefox-games-favicon.png" type="image/png" />
+  <link rel="stylesheet" href="/fonts.css" />
+  <link rel="stylesheet" href="/site.css" />
+</head>
+<body class="site">
+  <div id="site-header" data-active="updates"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="section-badge">TRANSPARENCIA Y EVOLUCIÓN</div>
+      <h1 class="page-title">Novedades y Hoja de ruta</h1>
+      <p class="page-subtitle">
+        Sigue lo que ya funciona en BlueFox Games, lo que estamos construyendo ahora y las novedades planeadas.
+      </p>
+    </section>
+
+    <div class="page-body">
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="columns" id="columns"></div>
+
+      <section class="section" style="padding-inline:0">
+        <div class="container">
+          <div class="cta-box">
+            <h2>¿Quieres probar la versión en funcionamiento?</h2>
+            <p>El Juego de Memoria 1x1 en línea ya está disponible. Crea una sala e invita a alguien.</p>
+            <div class="cta-actions">
+              <a href="/memoria" class="btn-primary-lg">Jugar ahora</a>
+              <button type="button" class="btn-secondary-lg" data-login>Iniciar sesión</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="/site.js"></script>
+  <script>
+    (() => {
+      // Fuente única de la hoja de ruta: edita aquí al lanzar o planificar algo.
+      const COLUMNS = [
+        {
+          key: 'done', title: 'Disponible', dot: 'dot-green', chip: 'green', card: '',
+          desc: 'Funcionando en la versión actual (v0.1).',
+          items: [
+            { title: 'Modo Solo y Campaña', badge: 'v0.2', desc: 'Jornada ampliada con 17 fases y 4 niveles libres contra el reloj o contra el Zorro.',
+              details: ['4 Mundos y 17 Fases (con Jefe Bonus) y calificación de 3 estrellas (★★★)', 'Duelo vs el Zorro Bot con modelo probabilístico de memoria', 'Partida Libre en 4 niveles (Principiante, Fácil, Medio y Difícil)', 'Récords y progreso guardados localmente'] },
+            { title: 'Fox Beat (Ritmo y Sonido)', badge: 'v0.2', desc: 'Juego original de memoria secuencial y reflejos audiovisuales.',
+              details: ['Sintetizador Web Audio API puro con 4 frecuencias armónicas', 'Consola sonora con pads táctiles y visualizador de audio', 'Control por mouse, toque o teclado con disposición ergonómica F-G-H-J', 'Asignación libre de teclas por color y preajustes en 1 clic', 'Clasificación de desempeño que destaca 12+ aciertos'] },
+            { title: 'Milky Way Defense (Sistema Solar)', badge: 'v0.3', desc: 'Port y remasterización espacial con 11 fases narrativas del Sistema Solar.',
+              details: ['Historia completa de la invasión estelar de 2525 con prólogo en perspectiva 3D y diario de a bordo en cada fase', 'Campaña solo de 11 fases partiendo de la Tierra, Venus, Mercurio, el Sol, Marte, el Cinturón Principal, Júpiter, Saturno, Urano, Neptuno y el Cinturón de Kuiper', 'Ilusión de vuelo hacia adelante con campo estelar 3D y aproximación planetaria en el horizonte', 'Árbol de mejoras progresivas: Láser Doble/Triple, Escudos, Cañones Rápidos y Bombas Inteligentes', 'Batallas de jefe contra el Recolector Vulcan en el Sol y el Dreadnought Leviatán en Kuiper: el jefe solo entra después de destruir toda la flota y llega con una nueva escolta de naves auxiliares', 'Bomba inteligente en disparo grueso: explota al impactar y alcanza solo la nave objetivo y las vecinas (área 3x3)', 'Escudo sin recarga y sin vidas extra: 5 disparos enemigos o 3 asteroides destruyen la nave, con barra azul, amarilla y roja según el daño', 'Pantalla única entre fases, sin repetir el briefing de la siguiente fase', 'Sintetizador de audio Web Audio API y controles para computadora y celular'] },
+          ],
+        },
+        {
+          key: 'progress', title: 'En desarrollo', dot: 'dot-amber', chip: 'amber', card: 'progress',
+          desc: 'Lo que se está construyendo ahora.',
+          items: [
+            { title: 'Nueva identidad visual', badge: 'Ahora', desc: 'Logo de BlueFox Games aplicado en todo el sitio.',
+              details: ['Ícono de la pestaña, encabezado, pie de página, modal de inicio de sesión y reverso de las cartas'] },
+            { title: 'Portal público', badge: 'Ahora', desc: 'Páginas de Inicio, Acerca de y Novedades con el estándar del ecosistema Blue Fox.',
+              details: ['Encabezado y pie de página compartidos', 'Diseño adaptable con menú para celular'] },
+            { title: 'Publicación en línea', badge: 'Ahora', desc: 'Despliegue en el servidor Blue Fox con dominio propio y HTTPS.',
+              details: ['Contenedor Docker en la infraestructura Blue Fox', 'Proxy con soporte para WebSocket'] },
+          ],
+        },
+        {
+          key: 'future', title: 'Planificado', dot: 'dot-purple', chip: 'purple', card: 'future',
+          desc: 'Próximas etapas de la hoja de ruta.',
+          items: [
+            { title: 'Inicio de sesión con Blue Fox ID', badge: 'Futuro', desc: 'Cuenta única del ecosistema vía Blue Fox IAM (Keycloak).',
+              details: ['Jugar como invitado sigue disponible', 'Mismo inicio de sesión que Finance y Aquarismo'] },
+            { title: 'Historial y ranking global', badge: 'Futuro', desc: 'Partidas guardadas y clasificación entre jugadores con Blue Fox ID.',
+              details: ['Estadísticas de victorias y pares encontrados', 'Ranking por juego'] },
+            { title: 'Juegos nuevos', badge: 'Futuro', desc: 'Más clásicos usando la misma base de salas e invitaciones.',
+              details: ['Juegos de mesa y de razonamiento (p. ej.: Conecta 4, Batalla Naval)', 'Lobby con salas públicas'] },
+          ],
+        },
+      ];
+
+      const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+      const tabs = document.getElementById('tabs');
+      const columns = document.getElementById('columns');
+
+      const TABS = [{ key: 'all', title: 'Resumen' }, ...COLUMNS];
+      tabs.innerHTML = TABS.map((t) => `
+        <button type="button" role="tab" class="tab" data-tab="${t.key}">
+          ${t.dot ? `<span class="tab-dot ${t.dot}"></span>` : ''}${t.title}${t.items ? ` (${t.items.length})` : ''}
+        </button>`).join('');
+
+      columns.innerHTML = COLUMNS.map((c) => `
+        <section class="status-col" data-col="${c.key}">
+          <div class="col-head">
+            <h2 class="col-title"><span class="tab-dot ${c.dot}"></span>${c.title}</h2>
+            <span class="chip ${c.chip}">${c.items.length} elementos</span>
+          </div>
+          <p class="col-desc">${c.desc}</p>
+          <div class="cards-list">
+            ${c.items.map((i) => `
+              <div class="update-card ${c.card}">
+                <div class="card-top"><h3>${esc(i.title)}</h3><span class="chip ${c.chip}">${esc(i.badge)}</span></div>
+                <p>${esc(i.desc)}</p>
+                <ul>${i.details.map((d) => `<li>${esc(d)}</li>`).join('')}</ul>
+              </div>`).join('')}
+          </div>
+        </section>`).join('');
+
+      function select(key) {
+        tabs.querySelectorAll('.tab').forEach((b) => {
+          const on = b.dataset.tab === key;
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-selected', String(on));
+        });
+        columns.querySelectorAll('.status-col').forEach((col) => (col.hidden = key !== 'all' && col.dataset.col !== key));
+        columns.classList.toggle('single', key !== 'all');
+      }
+      tabs.addEventListener('click', (e) => {
+        const btn = e.target.closest('.tab');
+        if (btn) select(btn.dataset.tab);
+      });
+      select('all');
+    })();
+  </script>
+</body>
+</html>

@@ -40,15 +40,15 @@ Jogo Godot do repositório vizinho `as-aventuras-de-alicia`. Aqui ficam só as p
 - **Na VPS** os arquivos precisam ser enviados à parte; o `docker-compose.prod.yml` monta a pasta no container:
   `rsync -av public/alicia/arquivos/ usuario@vps:~/apps/blue-fox/blue-fox-games/public/alicia/arquivos/`
 
-## Idiomas do site (português e inglês)
+## Idiomas do site (português, inglês e espanhol)
 
-Português na raiz, inglês em `/en/` (mesma convenção do Aquarismo), com slugs em inglês: `/en/`, `/en/games`, `/en/about`, `/en/updates`, `/en/alicia/`, `/en/alicia/play`, `/en/alicia/download`, `/en/alicia/walkthrough`.
+Português na raiz, inglês em `/en/` e espanhol em `/es/` (mesma convenção do Aquarismo), com slugs no idioma de cada um: `/en/games`, `/en/about`, `/en/updates`, `/en/alicia/{play,download,walkthrough}` e `/es/juegos`, `/es/acerca`, `/es/novedades`, `/es/alicia/{jugar,descargar,guia}` (a home é `/en/` e `/es/`).
 
-- **Cada idioma é um HTML próprio** (`public/en/*.html` são cópias traduzidas à mão das páginas em português, com `<html lang="en">`). Ao mudar uma página, mude as duas. Cada página tem `<link rel="alternate" hreflang>` para as duas versões (relativos: o domínio ainda não existe, então não há sitemap).
-- `site.js` tem a tabela `ROUTES` (par pt/en de cada página): ela alimenta o seletor **PT | EN** do cabeçalho e da gaveta, que só aparece em páginas que existem nos dois idiomas, e os links do menu. Página traduzida nova = uma linha em `ROUTES`. A escolha vai para `localStorage` (`bf-lang`); na primeira visita a uma página em português, um navegador em inglês é levado à versão em inglês.
-- Os textos dos jogos do catálogo em inglês ficam em `window.BF_GAMES_EN` (`games.js`, por `id`); jogo novo = acrescentar o mesmo `id` lá.
+- **Cada idioma é um HTML próprio** (`public/en/*.html` e `public/es/*.html` são cópias traduzidas à mão das páginas em português, com `<html lang="en">` / `"es"`). Ao mudar uma página, mude as duas. Cada página tem `<link rel="alternate" hreflang>` para as três versões (relativos: o domínio ainda não existe, então não há sitemap).
+- `site.js` tem a tabela `ROUTES` (pt/en/es de cada página): ela alimenta o seletor **PT | EN | ES** do cabeçalho e da gaveta, que só aparece em páginas que existem nos dois idiomas, e os links do menu. Página traduzida nova = uma linha em `ROUTES`. A escolha vai para `localStorage` (`bf-lang`); na primeira visita a uma página em português, um navegador em inglês ou espanhol é levado à versão correspondente.
+- Os textos dos jogos do catálogo ficam em `window.BF_GAMES_EN` e `window.BF_GAMES_ES` (`games.js`, por `id`); jogo novo = acrescentar o mesmo `id` lá.
 - **Ainda só em português**: os próprios jogos (`/memoria`, `/beat`, `/defense`, `/pulse`, `/genius`) e o jogo web de Alícia (que sempre abre em português até o inglês dele ser liberado).
-- O detonado em inglês é gerado no repositório do jogo (`tools/gerar_detonado.py --en`, texto em `tools/detonado_en.py`) e copiado por `tools/publicar_no_site.sh`; `public/en/alicia/walkthrough.html` é versionado (não edite à mão).
+- Os detonados em inglês e espanhol são gerados no repositório do jogo (`tools/gerar_detonado.py --en|--es`, textos em `tools/detonado_en.py` e `detonado_es.py`) e copiado por `tools/publicar_no_site.sh`; `public/en/alicia/walkthrough.html` e `public/es/alicia/guia.html` são versionados (não edite à mão).
 
 ## Páginas legais (`/legal/`)
 
@@ -56,7 +56,7 @@ Política de privacidade e termos de uso, em português e inglês, pensadas para
 
 - **Fonte**: `legal/<idioma>/privacy.md`, `terms.md` e `ui.json`; `legal/idiomas.json` lista os idiomas (`"pronto": true` publica); `legal/entidade.json` tem os dados de quem responde pelo serviço; `legal/versao.json` tem versão e data.
 - **Gerar**: `npm run legal:build` escreve `public/legal/` (**versionado; não edite à mão**). `npm run legal:check` confere idiomas e seções (roda no `npm test`). `npm run legal:strict` falha se `entidade.json` tiver campo pendente: **rode antes de publicar**.
-- **Idioma novo**: copie `legal/pt` para `legal/<codigo>`, traduza, acrescente em `idiomas.json` e, para o cabeçalho e o rodapé, uma entrada em `TEXTS` no `public/site.js`.
+- **Idiomas hoje**: pt, en e es (o espanhol foi traduzido sem revisão jurídica: peça uma antes de publicar). **Idioma novo**: copie `legal/pt` para `legal/<codigo>`, traduza, acrescente em `idiomas.json` e, para o cabeçalho e o rodapé, uma entrada em `TEXTS` no `public/site.js`.
 - **Revise o texto se mudar o que os jogos coletam** (conta, ranking, analytics, fontes do Google, banco de dados). Ele descreve o estado atual: sem cookies, sem anúncios, sem banco, IP só para limite de abuso, fontes hospedadas por nós (`public/fonts`). A seção de anúncios do Google descreve o futuro: ao ligar anúncios, atualize o texto, `versao.json` e ponha um aviso de cookies (CMP) para Europa/Reino Unido.
 
 ## Protocolo (namespace `/memory`)

@@ -146,3 +146,62 @@ window.BF_GAMES_EN = {
     ],
   },
 };
+
+/* Textos em espanhol de cada jogo (a página /es/juegos usa estes campos). Mesmo formato do BF_GAMES_EN. */
+window.BF_GAMES_ES = {
+  alicia: {
+    title: 'Las Aventuras de Alícia',
+    href: '/es/alicia/',
+    tags: ['Solo', 'Aventura 2D', 'Pixel art', 'Versión de prueba'],
+    players: '1 jugador',
+    duration: '40–60 min',
+    description:
+      'La inundación dejó aislada a tu familia. Sube la Chapada, aprende a encoger y enfrenta la primera mazmorra dentro de un árbol antiguo.',
+    rules: [
+      'Explora la villa, el sendero y el bosque, y conversa con los animales.',
+      'Encoge en los círculos de piedra para encontrar secretos.',
+      'Resuelve acertijos y vence al jefe de la primera mazmorra.',
+      'Juega en el navegador o descarga para Windows y Linux; hay una guía paso a paso completa.',
+    ],
+  },
+  memoria: {
+    title: 'Juego de Memoria',
+    tags: ['1x1 en línea', 'Campaña Solo', 'vs Zorro (Bot)'],
+    players: '1 o 2 jugadores',
+    duration: '2–8 min',
+    description:
+      'Encuentra los pares en la Jornada de 17 fases, enfrenta al Bot del Zorro en duelos tácticos o crea una sala para desafiar a alguien en línea.',
+    rules: [
+      'Modo Campaña: 4 Mundos y 17 Fases (con Jefe Bonus) y calificación de 3 estrellas (★★★).',
+      'Modo Libre: elige entre 4 niveles contra el reloj o en Duelo contra el Zorro.',
+      '1x1 en línea: crea una sala, comparte el enlace y juega con alguien en tiempo real.',
+      'En tu turno, voltea dos cartas. Si aciertas, ganas el punto y juegas de nuevo.',
+    ],
+  },
+  beat: {
+    tags: ['Solo', 'Reflejos y Sonido', 'Teclado o Mouse'],
+    players: '1 jugador',
+    duration: '1–5 min',
+    description:
+      'Sigue el ritmo de luces y sonidos de la consola del Zorro. Memoriza la secuencia creciente de golpes y repítela a tiempo sin equivocarte.',
+    rules: [
+      'Observa y escucha la secuencia sonora que toca la consola Fox Beat.',
+      'Repítela en el mismo orden tocando los pads iluminados o las teclas.',
+      'En cada ronda superada se suma un nuevo golpe y el ritmo se acelera.',
+      '¡Llega a 12 o más golpes para entrar al ranking de Maestros de Fox Beat!',
+    ],
+  },
+  defense: {
+    tags: ['Solo', 'Campaña de 11 Fases', 'Espacio y Mejoras', 'Vuelo 3D'],
+    players: '1 jugador',
+    duration: '5–15 min',
+    description:
+      'Defiende el Sistema Solar y la Vía Láctea a bordo de la Blue Fox Starfighter. ¡Enfrenta a la armada bioalienígena en 11 fases cósmicas desde la Tierra hasta el Cinturón de Kuiper!',
+    rules: [
+      'Campaña Solo del Sistema Solar: 11 fases narrativas, de la Tierra al Cinturón de Kuiper.',
+      'Defiende los planetas, enfrenta la forja solar en el Sol y cruza los 2 cinturones de asteroides.',
+      'Desbloquea mejoras vitales: Láser Doble, Láser Triple, Escudo de Plasma, Cañones Rápidos y Bombas de Antimateria.',
+      'Efecto de vuelo hacia adelante con estrellas 3D y planetas que se acercan en el horizonte.',
+    ],
+  },
+};
