@@ -1,0 +1,17 @@
+{
+  "docs": {
+    "privacy": { "titulo": "Política de Privacidad", "menu": "Privacidad", "descricao": "Cómo Blue Fox Games y el juego Las Aventuras de Alícia tratan los datos personales (LGPD, GDPR y leyes de EE. UU.)." },
+    "terms": { "titulo": "Términos de Uso", "menu": "Términos de Uso", "descricao": "Reglas de uso del sitio Blue Fox Games y del juego Las Aventuras de Alícia." }
+  },
+  "selo_privacy": "PRIVACIDAD",
+  "selo_terms": "TÉRMINOS",
+  "atualizado": "Última actualización",
+  "versao": "Versión",
+  "indice": "En este documento",
+  "idioma": "Idioma",
+  "outros": "Otros documentos",
+  "aviso_pendente": "Atención: este documento tiene campos aún sin completar.",
+  "pendente": "por completar",
+  "escolher_idioma": "Elige el idioma",
+  "ler": "Leer"
+}

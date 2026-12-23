@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Updates &amp; Roadmap · BlueFox Games</title>
+  <meta name="description" content="What already works in BlueFox Games, what is in development and what is coming." />
+  <link rel="alternate" hreflang="pt-BR" href="/atualizacoes" />
+  <link rel="alternate" hreflang="en" href="/en/updates" />
+  <link rel="alternate" hreflang="es" href="/es/novedades" />
+  <link rel="alternate" hreflang="x-default" href="/atualizacoes" />
+  <link rel="icon" href="/bluefox-games-favicon.png" type="image/png" />
+  <link rel="stylesheet" href="/fonts.css" />
+  <link rel="stylesheet" href="/site.css" />
+</head>
+<body class="site">
+  <div id="site-header" data-active="updates"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="section-badge">TRANSPARENCY &amp; PROGRESS</div>
+      <h1 class="page-title">Updates &amp; Roadmap</h1>
+      <p class="page-subtitle">
+        Follow what already works in BlueFox Games, what we are building now and the planned news.
+      </p>
+    </section>
+
+    <div class="page-body">
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="columns" id="columns"></div>
+
+      <section class="section" style="padding-inline:0">
+        <div class="container">
+          <div class="cta-box">
+            <h2>Want to try the live version?</h2>
+            <p>The online 1v1 Memory Match is already available. Create a room and invite someone.</p>
+            <div class="cta-actions">
+              <a href="/memoria" class="btn-primary-lg">Play now</a>
+              <button type="button" class="btn-secondary-lg" data-login>Log in</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="/site.js"></script>
+  <script>
+    (() => {
+      // Single source of the roadmap: edit here when you release or plan something.
+      const COLUMNS = [
+        {
+          key: 'done', title: 'Available', dot: 'dot-green', chip: 'green', card: '',
+          desc: 'Working in the current version (v0.1).',
+          items: [
+            { title: 'Solo Mode & Campaign', badge: 'v0.2', desc: 'Expanded journey with 17 stages and 4 free-play levels against the clock or against the Fox.',
+              details: ['4 Worlds and 17 Stages (with a Bonus Boss) and a 3-star rating (★★★)', 'Duel vs the Fox Bot with a probabilistic memory model', 'Free Play in 4 levels (Beginner, Easy, Medium and Hard)', 'Records and progress saved locally'] },
+            { title: 'Fox Beat (Rhythm & Sound)', badge: 'v0.2', desc: 'Original sequence-memory and audiovisual-reflex game.',
+              details: ['Pure Web Audio API synthesizer with 4 harmonic frequencies', 'Sonic console with tactile pads and an audio visualizer', 'Mouse, touch or keyboard control with the ergonomic F-G-H-J layout', 'Free key mapping per color and one-click presets', 'Performance rating highlighting 12+ hits'] },
+            { title: 'Milky Way Defense (Solar System)', badge: 'v0.3', desc: 'Space port and remaster with 11 story stages across the Solar System.',
+              details: ['Full story of the 2525 stellar invasion with a 3D-perspective prologue and a captain\'s log on every stage', 'An 11-stage solo campaign from Earth, Venus, Mercury, the Sun, Mars, the Main Belt, Jupiter, Saturn, Uranus, Neptune and the Kuiper Belt', 'Forward-flight illusion with a 3D starfield and planets approaching on the horizon', 'Progressive upgrade tree: Double/Triple Laser, Shields, Rapid Cannons and Smart Bombs', 'Boss battles against the Vulcan Collector at the Sun and the Leviathan Dreadnought in the Kuiper Belt: the boss only appears after the whole fleet is destroyed and arrives with a new escort of auxiliary ships', 'Heavy smart-bomb shot: explodes on impact and hits only the target ship and its neighbors (3x3 area)', 'No-recharge shield and no extra lives: 5 enemy shots or 3 asteroids destroy the ship, with a blue, yellow and red bar as damage grows', 'A single screen between stages, without repeating the next stage briefing', 'Web Audio API sound synthesizer and controls for desktop and mobile'] },
+          ],
+        },
+        {
+          key: 'progress', title: 'In development', dot: 'dot-amber', chip: 'amber', card: 'progress',
+          desc: 'What is being built right now.',
+          items: [
+            { title: 'New visual identity', badge: 'Now', desc: 'BlueFox Games logo applied across the whole site.',
+              details: ['Tab icon, header, footer, login modal and card backs'] },
+            { title: 'Public portal', badge: 'Now', desc: 'Home, About and Updates pages in the Blue Fox ecosystem style.',
+              details: ['Shared header and footer', 'Responsive layout with a mobile menu'] },
+            { title: 'Going online', badge: 'Now', desc: 'Deployment on the Blue Fox server with its own domain and HTTPS.',
+              details: ['Docker container on the Blue Fox infrastructure', 'Proxy with WebSocket support'] },
+          ],
+        },
+        {
+          key: 'future', title: 'Planned', dot: 'dot-purple', chip: 'purple', card: 'future',
+          desc: 'Next steps on the roadmap.',
+          items: [
+            { title: 'Login with Blue Fox ID', badge: 'Future', desc: 'A single ecosystem account via Blue Fox IAM (Keycloak).',
+              details: ['Playing as a guest remains available', 'Same login as Finance and Aquarismo'] },
+            { title: 'History and global leaderboard', badge: 'Future', desc: 'Saved matches and rankings among players with a Blue Fox ID.',
+              details: ['Statistics of wins and pairs found', 'Leaderboard per game'] },
+            { title: 'New games', badge: 'Future', desc: 'More classics built on the same rooms and invites foundation.',
+              details: ['Board and logic games (e.g. Connect 4, Battleship)', 'Lobby with public rooms'] },
+          ],
+        },
+      ];
+
+      const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+      const tabs = document.getElementById('tabs');
+      const columns = document.getElementById('columns');
+
+      const TABS = [{ key: 'all', title: 'Overview' }, ...COLUMNS];
+      tabs.innerHTML = TABS.map((t) => `
+        <button type="button" role="tab" class="tab" data-tab="${t.key}">
+          ${t.dot ? `<span class="tab-dot ${t.dot}"></span>` : ''}${t.title}${t.items ? ` (${t.items.length})` : ''}
+        </button>`).join('');
+
+      columns.innerHTML = COLUMNS.map((c) => `
+        <section class="status-col" data-col="${c.key}">
+          <div class="col-head">
+            <h2 class="col-title"><span class="tab-dot ${c.dot}"></span>${c.title}</h2>
+            <span class="chip ${c.chip}">${c.items.length} items</span>
+          </div>
+          <p class="col-desc">${c.desc}</p>
+          <div class="cards-list">
+            ${c.items.map((i) => `
+              <div class="update-card ${c.card}">
+                <div class="card-top"><h3>${esc(i.title)}</h3><span class="chip ${c.chip}">${esc(i.badge)}</span></div>
+                <p>${esc(i.desc)}</p>
+                <ul>${i.details.map((d) => `<li>${esc(d)}</li>`).join('')}</ul>
+              </div>`).join('')}
+          </div>
+        </section>`).join('');
+
+      function select(key) {
+        tabs.querySelectorAll('.tab').forEach((b) => {
+          const on = b.dataset.tab === key;
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-selected', String(on));
+        });
+        columns.querySelectorAll('.status-col').forEach((col) => (col.hidden = key !== 'all' && col.dataset.col !== key));
+        columns.classList.toggle('single', key !== 'all');
+      }
+      tabs.addEventListener('click', (e) => {
+        const btn = e.target.closest('.tab');
+        if (btn) select(btn.dataset.tab);
+      });
+      select('all');
+    })();
+  </script>
+</body>
+</html>

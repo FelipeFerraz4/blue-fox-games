@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BlueFox Games · Online games to play solo or with friends</title>
+  <meta name="description"
+    content="Quick browser games from the Blue Fox ecosystem. Create a room, send the link and play with anyone, no sign-up." />
+  <link rel="alternate" hreflang="pt-BR" href="/" />
+  <link rel="alternate" hreflang="en" href="/en/" />
+  <link rel="alternate" hreflang="es" href="/es/" />
+  <link rel="alternate" hreflang="x-default" href="/" />
+  <link rel="icon" href="/bluefox-games-favicon.png" type="image/png" />
+  <link rel="stylesheet" href="/fonts.css" />
+  <link rel="stylesheet" href="/site.css" />
+  <script>
+    // Compatibilidade: convites antigos apontavam para /?sala=CODE.
+    if (new URLSearchParams(location.search).has('sala')) location.replace('/memoria' + location.search);
+  </script>
+</head>
+
+<body class="site">
+  <div id="site-header" data-active="home"></div>
+
+  <main>
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-inner">
+        <div class="badge-pill"><span class="badge-dot"></span>BLUE FOX ECOSYSTEM &bull; ONLINE GAMES</div>
+
+        <h1 class="hero-title">
+          Quick games to play solo or
+          <span class="highlight">with whoever you like</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Create a room, send the link and play in real time with someone across town or across the world.
+          Right in your browser, on a computer or a phone, with nothing to install and no sign-up.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="/memoria" class="btn-primary-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M8 5v14l11-7z" />
+            </svg>
+            <span>Play now</span>
+          </a>
+          <button type="button" class="btn-secondary-lg" data-login>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+            <span>Log in</span>
+          </button>
+        </div>
+
+        <!-- Prévia fiel do jogo da memória -->
+        <div class="preview-wrap" aria-hidden="true">
+          <div class="preview-glow"></div>
+          <div class="preview">
+            <div class="mock-head">
+              <div class="dots"><span></span><span></span><span></span></div>
+              <div class="mock-url">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#38b6ff" stroke-width="2">
+                  <rect x="3" y="11" width="18" height="11" rx="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+                <span>bluefox-games/memoria?sala=FOX7</span>
+              </div>
+              <div class="mock-badge">PROTOTYPE &bull; v0.1</div>
+            </div>
+            <div class="mock-body">
+              <div class="mock-scores">
+                <div class="mock-player p0"><span>Felipe<small>You</small></span><b>3</b></div>
+                <div class="mock-turn">Your turn!</div>
+                <div class="mock-player p1"><span>Alícia<small>Opponent</small></span><b>2</b></div>
+              </div>
+              <div class="mock-board">
+                <div class="mock-card m0">🦊</div>
+                <div class="mock-card"></div>
+                <div class="mock-card m1">🐙</div>
+                <div class="mock-card"></div>
+                <div class="mock-card up">🐢</div>
+                <div class="mock-card"></div>
+                <div class="mock-card"></div>
+                <div class="mock-card m0">🐬</div>
+                <div class="mock-card"></div>
+                <div class="mock-card m1">🦉</div>
+                <div class="mock-card"></div>
+                <div class="mock-card m0">🦊</div>
+                <div class="mock-card m1">🐙</div>
+                <div class="mock-card"></div>
+                <div class="mock-card m0">🐬</div>
+                <div class="mock-card"></div>
+                <div class="mock-card m1">🦉</div>
+                <div class="mock-card"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Jogos -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-badge">GAME CATALOG</div>
+          <h2 class="section-title">Pick your game</h2>
+          <p class="section-subtitle">We started with the classic and keep growing. Follow what is coming on the updates
+            page.</p>
+        </div>
+
+        <div class="games-grid">
+          <article class="game-card">
+            <div class="game-emoji">🧠</div>
+            <div class="game-meta">
+              <span class="chip green">Available</span>
+              <span class="chip">1v1 online</span>
+              <span class="chip purple">Turn-based</span>
+            </div>
+            <h3>Memory Match (1v1)</h3>
+            <p>Create a room by link and compete with a friend in real time. Match a pair and play again; miss and the turn
+              passes. Three board sizes.</p>
+            <a href="/memoria?modo=online" class="btn-primary-lg btn-block">Play 1v1 Online</a>
+          </article>
+
+          <article class="game-card">
+            <div class="game-emoji">🦊</div>
+            <div class="game-meta">
+              <span class="chip green">Available</span>
+              <span class="chip">Solo Campaign</span>
+              <span class="chip purple">vs Fox (AI)</span>
+            </div>
+            <h3>Memory Match vs the computer</h3>
+            <p>Play the Solo Journey of 17 stages and 4 worlds plus a Bonus Boss in search of 3 stars, or take on the Duel against the Blue
+              Fox with a probabilistic AI in 4 levels.</p>
+            <div class="game-card-features">
+              <span>🗺️ <strong>Journey:</strong> 17 stages in 4 worlds + bonus</span>
+              <span>🦊 <strong>Duel:</strong> 4 AI levels with memory</span>
+            </div>
+            <a href="/memoria?modo=bot" class="btn-primary-lg btn-block">Play against the Fox</a>
+          </article>
+
+          <article class="game-card">
+            <div class="game-emoji">⚡</div>
+            <div class="game-meta">
+              <span class="chip green">Available</span>
+              <span class="chip">Solo</span>
+              <span class="chip purple">Reflex &amp; Sound</span>
+            </div>
+            <h3>Fox Beat</h3>
+            <p>Follow the rhythm of lights and sounds on the Fox's deck. Memorize the growing sequence of beats and repeat it on time without a mistake.</p>
+            <div class="game-card-features">
+              <span>⚡ <strong>Challenge:</strong> The pace speeds up every round</span>
+              <span>⌨️ <strong>Keys:</strong> Configurable F, G, H, J shortcuts</span>
+            </div>
+            <a href="/beat" class="btn-primary-lg btn-block">Play Fox Beat</a>
+          </article>
+
+          <article class="game-card">
+            <div class="game-emoji">🌌</div>
+            <div class="game-meta">
+              <span class="chip green">Available</span>
+              <span class="chip">Solo Campaign</span>
+              <span class="chip purple">3D Flight &amp; Upgrades</span>
+            </div>
+            <h3>Milky Way Defense</h3>
+            <p>Defend the Solar System and the Milky Way across 11 story stages from Earth to the Kuiper Belt aboard the Blue Fox Starfighter.</p>
+            <div class="game-card-features">
+              <span>🗺️ <strong>Solar System:</strong> 11 stages, the Sun and 2 belts</span>
+              <span>⚡ <strong>Arsenal:</strong> Multiple lasers, shield and bomb</span>
+            </div>
+            <a href="/defense" class="btn-primary-lg btn-block">Play Milky Way Defense</a>
+          </article>
+        </div>
+
+        <div class="center" style="margin-top:2rem">
+          <a href="/en/games" class="btn-secondary-lg">See the full catalog →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Recursos -->
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-badge">HOW IT WORKS</div>
+          <h2 class="section-title">Built for playing at a distance</h2>
+          <p class="section-subtitle">Everything the prototype already delivers today.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature">
+            <div class="feature-icon icon-blue">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+              </svg>
+            </div>
+            <h3>Invite by link</h3>
+            <p>Create the room and send the link or the 4-letter code. The match starts as soon as the other person joins.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon icon-purple">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <h3>Fair play</h3>
+            <p>The server controls the match and only reveals a card when it is flipped. You can't peek through the
+              browser.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon icon-green">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="23 4 23 10 17 10" />
+                <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" />
+              </svg>
+            </div>
+            <h3>Automatic reconnection</h3>
+            <p>Lost your connection or reloaded the page? You return to the same spot, with the score intact.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon icon-amber">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="5" y="2" width="14" height="20" rx="2" />
+                <line x1="12" y1="18" x2="12.01" y2="18" />
+              </svg>
+            </div>
+            <h3>Computer and phone</h3>
+            <p>Responsive interface: each player uses whatever device is at hand, with no app to install.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Resumo do Sobre -->
+    <section class="section">
+      <div class="container">
+        <div class="about-card">
+          <div class="section-head" style="margin-bottom:0">
+            <div class="section-badge">OUR STORY</div>
+            <h2 class="section-title">The origin of BlueFox Games</h2>
+            <p class="section-subtitle">The entertainment vertical of Blue Fox Global Group, built on the same
+              technology as the other products in the ecosystem.</p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-box">
+              <div class="feature-icon icon-purple">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <div>
+                <h3>Bringing people closer</h3>
+                <p>Born from the wish to play with people far away: a link is all it takes to start a match together.</p>
+              </div>
+            </div>
+            <div class="about-box">
+              <div class="feature-icon icon-blue">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                </svg>
+              </div>
+              <div>
+                <h3>Part of the Blue Fox ecosystem</h3>
+                <p>Same identity and, soon, the same login as BlueFox Finance and Blue Fox Aquarismo.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="center">
+            <a href="/en/about" class="btn-ghost-link">Read the full story →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Chamada final -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta-box">
+          <h2>Ready for your first match?</h2>
+          <p>Play now as a guest or log in to follow the news.</p>
+          <div class="cta-actions">
+            <a href="/memoria" class="btn-primary-lg">Play now</a>
+            <button type="button" class="btn-secondary-lg" data-login>Log in</button>
+            <a href="/en/updates" class="btn-ghost-link">See updates &amp; roadmap →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="/site.js"></script>
+</body>
+
+</html>
